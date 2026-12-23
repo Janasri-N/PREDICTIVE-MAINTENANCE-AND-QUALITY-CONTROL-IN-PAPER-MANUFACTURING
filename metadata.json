@@ -1,0 +1,58 @@
+{
+  "model_name": "Random Forest Classifier",
+  "primary_accuracy": 1.0,
+  "primary_f1": 1.0,
+  "classes": [
+    "Bearing Wear",
+    "Critical Fault",
+    "Healthy",
+    "Misalignment",
+    "Motor Overheating",
+    "Roller Unbalance"
+  ],
+  "features": [
+    "vibration_x",
+    "vibration_y",
+    "vibration_z",
+    "vibration_magnitude",
+    "temperature",
+    "motor_speed",
+    "pwm",
+    "rolling_vib_mean",
+    "rolling_vib_std",
+    "temp_trend",
+    "vib_trend"
+  ],
+  "feature_importances": {
+    "temperature": 0.2404,
+    "rolling_vib_std": 0.1884,
+    "temp_trend": 0.1498,
+    "vibration_magnitude": 0.1166,
+    "rolling_vib_mean": 0.0919,
+    "motor_speed": 0.0671,
+    "vib_trend": 0.0524,
+    "vibration_z": 0.0452,
+    "pwm": 0.0327,
+    "vibration_x": 0.0083,
+    "vibration_y": 0.0071
+  },
+  "model_comparison": [
+    {
+      "model": "Random Forest",
+      "accuracy": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.9922,
+      "f1_score": 0.9922
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9978,
+      "f1_score": 0.9978
+    }
+  ],
+  "dataset_samples": 3600,
+  "disclaimer": "DISCLAIMER: This dataset consists of synthetic time-series sensor data created for software prototyping, algorithmic verification, and academic demonstration of an Industry 4.0 predictive maintenance system. It simulates vibration and thermal signatures of a DC motor-driven paper mill roller prototype and does not represent certified operational data from an active industrial paper mill."
+}
